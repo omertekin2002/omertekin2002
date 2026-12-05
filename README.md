@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+<img src="koi/koi.gif" width="256" alt="Animated koi based on my public GitHub activity" />
+
 <!--
 **omertekin2002/omertekin2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
